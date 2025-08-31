@@ -1,0 +1,8 @@
+[package]
+name = "kampus_token"
+version = "1.0.0"
+
+[dependencies]
+
+[addresses]
+kampus_token = "0x0"
